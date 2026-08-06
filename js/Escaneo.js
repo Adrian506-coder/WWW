@@ -1,4 +1,4 @@
-const API = "https://consistency-various-meeting-dot.trycloudflare.com/test/api/index.php";
+const API = "https://reductions-johnston-tool-itunes.trycloudflare.com/test/api/index.php";
 
 // Bloquear navegación hacia atrás
 history.pushState(null, null, location.href);
