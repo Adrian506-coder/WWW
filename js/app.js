@@ -1,5 +1,5 @@
-const API = "https://consistency-various-meeting-dot.trycloudflare.com/test/api/index.php";
-const API_ESTUDIANTES = "https://consistency-various-meeting-dot.trycloudflare.com/test/api/Estudiantes.php";
+const API = "https://reductions-johnston-tool-itunes.trycloudflare.com/test/api/index.php";
+const API_ESTUDIANTES = "https://reductions-johnston-tool-itunes.trycloudflare.com/test/api/Estudiantes.php";
 
 function fetchConAuth(url, opciones = {}) {
     const jwt = localStorage.getItem("jwt");
